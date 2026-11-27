@@ -1,0 +1,18 @@
+# 数据集（体积大，不入库）
+steel_data/
+datasets/
+*.zip
+
+# 预训练权重（可从 ultralytics 官方下载）
+yolo12n.pt
+yolov12n.pt
+
+# 训练中间产物
+runs/
+__pycache__/
+.ipynb_checkpoints*/
+
+# 凭据与临时文件
+.env
+*.log
+last.pt
